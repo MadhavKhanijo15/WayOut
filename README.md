@@ -1,6 +1,7 @@
 <div align="center">
+<img width="501" height="177" alt="wayout-logo" src="https://github.com/user-attachments/assets/dd8c63cc-2a97-4355-81df-cdd903c0ddbf" />
 
-<img src="docs/banner.png" alt="WayOut — Guiding you through the chaos" width="100%">
+<img alt="WayOut — Guiding you through the chaos" width="100%">
 
 <br>
 
