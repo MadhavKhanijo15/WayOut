@@ -1,23 +1,13 @@
-<div align="center">
-  <img width="501" height="177" alt="wayout-logo" src="https://github.com/user-attachments/assets/bcbcbe0f-1cc1-44c1-b345-3fb16a124f2f">
-</div>
+<p align="center">
+  <img src="www/icons/wayout-logo.png" alt="Project Image" width="300">
+</p>
 
-<div align="center">
-
-<img alt="WayOut — Guiding you through the chaos" width="100%">
+<h3 align="center">Guiding you through the chaos</h3>
 
 <br>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-ES2020-424242?style=flat-square&logo=javascript&logoColor=d0d7dd)
-![Three.js](https://img.shields.io/badge/Three.js-r128-424242?style=flat-square&logo=threedotjs&logoColor=d0d7dd)
-![Capacitor](https://img.shields.io/badge/Capacitor-7-424242?style=flat-square&logo=capacitor&logoColor=d0d7dd)
-![PWA](https://img.shields.io/badge/PWA-offline--ready-424242?style=flat-square&logo=pwa&logoColor=d0d7dd)
-![Backend](https://img.shields.io/badge/Backend-none-af9d8f?style=flat-square)
-
 **An emergency-first 3D indoor navigator for large buildings.**
 Everyday wayfinding by day. Clear, choosable exit routes when it matters.
-
-[Features](#features) · [Emergency mode](#emergency-mode) · [How it works](#how-it-works) · [Tech stack](#tech-stack) · [Getting started](#getting-started) · [Future scope](#future-scope)
 
 </div>
 
