@@ -1,4 +1,5 @@
-<img width="501" height="177" alt="wayout-logo" src="https://github.com/user-attachments/assets/dd8c63cc-2a97-4355-81df-cdd903c0ddbf" />
+<div align="center">
+<img width="501" height="177" alt="wayout-logo" src="https://github.com/user-attachments/assets/bcbcbe0f-1cc1-44c1-b345-3fb16a124f2f" />
 
 <div align="center">
 
