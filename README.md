@@ -139,11 +139,10 @@ You can access and run the application using either of the following methods:
 Method 1: Run Locally (Using Source Code)
 Clone the repository:
 bash
-git clone https://github.com/USERNAME/REPOSITORY-NAME.git
-
+git clone https://github.com/MadhavKhanijo15/WayOut.git
 Navigate to the project directory:
 bash
-cd REPOSITORY-NAME
+cd WayOut
 
 Install the dependencies:
 bash
@@ -153,7 +152,7 @@ Start the development server:
 bash
 npm run dev
 
-Open the local URL displayed in your terminal (usually http://localhost:5173) in your browser.
+Open the local URL displayed in your terminal (usually `http://localhost:5173` ) in your browser.
 
 Method 2: Access the Live Application
 
