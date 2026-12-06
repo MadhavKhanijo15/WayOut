@@ -121,33 +121,16 @@ wayout/
 └── README.md
 ```
 
-## 🎨 Brand
-
-| Role | Color | Hex |
-|---|---|---|
-| Primary | ![#424242](https://placehold.co/16x16/424242/424242.png) | `#424242` |
-| Secondary | ![#d0d7dd](https://placehold.co/16x16/d0d7dd/d0d7dd.png) | `#d0d7dd` |
-| Secondary | ![#af9d8f](https://placehold.co/16x16/af9d8f/af9d8f.png) | `#af9d8f` |
 
 ## 🗓️ Roadmap
 
-- [x] 3D building map with day-to-day navigation
-- [x] Emergency mode with multiple exit routes
-- [x] Mobile app prototype
+- [ ] 3D building map with day-to-day navigation
+- [ ] Emergency mode with multiple exit routes
+- [ ] Mobile app prototype
 - [ ] Live GPS integration in the mobile app
-- [ ] Kiosk-style website hosting 3D maps of multiple buildings
 - [ ] Building onboarding flow (map upload / admin panel)
 
-## 🏆 Recognition
 
-**Top 25 Finalist at Vedathon**, out of 1000+ participating teams.
-
-## 👥 Team
-
-| Name | Role |
-|---|---|
-| Prateek Bansal | _add role_ |
-| _Teammate_ | _add role_ |
 
 ## 📄 License
 
