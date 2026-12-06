@@ -26,10 +26,6 @@ The same engine powers two modes:
 
 The included demo uses **DLF Mall of India** as the sample venue: 5 floors, 162 shops, 2 exits and 11 vertical connectors.
 
-<div align="center">
-<img src="docs/screenshot-navigate.png" alt="WayOut navigation view on desktop" width="92%">
-</div>
-
 ## Features
 
 ### Navigation
@@ -66,22 +62,12 @@ Shop names are matched with a tolerant (fuzzy) matcher, so small speech-recognit
 
 Switch on **Emergency mode** from the sidebar or the red button on the map. The map gets a red frame so the state is always clear.
 
-<div align="center">
-<img src="docs/screenshot-emergency.png" alt="Emergency mode showing multiple routes to the exits" width="92%">
-</div>
-
 - **All routes, not one.** Every distinct route from your location to each open exit is drawn on the map and labelled A, B, C and so on. Routes are listed by distance and are **not ranked or recommended**, so the person decides.
 - **Built for crowd management.** Choosing different routes and different exits spreads people across the building.
 - **Safety rules built in.** Lifts are never used, and routes never cut through shops, only corridors.
 - **Tap a route to focus it.** The selected route is highlighted, the others fade, and its steps appear in the panel.
 - **Show more or fewer.** The three most direct routes per exit are shown by default, and **Show all** reveals every alternative.
 - **Live changes.** Mark an exit as **Blocked**, or mark a staircase or escalator as unusable, and all routes are recomputed immediately.
-
-## Mobile experience
-
-<div align="center">
-<img src="docs/screenshot-mobile.png" alt="WayOut on a phone: navigation and emergency mode" width="78%">
-</div>
 
 ## How it works
 
@@ -116,8 +102,7 @@ flowchart LR
 | Offline and install | Web App Manifest and Service Worker (cache-first) |
 | Mobile app | Capacitor 7 (Android WebView). iOS is possible with Xcode. |
 | Icons and type | Inline SVG icon sprite, self-hosted Bricolage Grotesque and Instrument Sans (WOFF2) |
-| Backend | None. The app runs entirely on the device. |
-| Hosting | Any static host (Netlify, Vercel, GitHub Pages) |
+| Hosting | Netlify |
 
 ## Demo venue data
 
@@ -140,7 +125,7 @@ wayout/
 │   ├── lib/three.min.js        # Three.js r128, bundled locally
 │   ├── fonts/                  # Self-hosted WOFF2 fonts
 │   └── icons/                  # App icons and logo
-├── docs/                       # README banner and screenshots
+├── snippets/                       # README banner and screenshots
 ├── capacitor.config.json       # Capacitor configuration
 ├── package.json                # Capacitor dependencies and scripts
 ├── icon-source-1024.png        # Source image for Android icon generation
@@ -149,72 +134,38 @@ wayout/
 
 ## Getting started
 
-### Run in the browser
+You can access and run the application using either of the following methods:
 
-```bash
-npm run serve            # serves ./www at http://localhost:8080
-# or, without npm:
-cd www && python3 -m http.server 8080
-```
+Method 1: Run Locally (Using Source Code)
+Clone the repository:
+bash
+git clone https://github.com/USERNAME/REPOSITORY-NAME.git
 
-Open `http://localhost:8080`. Use `localhost` or HTTPS, because service workers and speech input need a secure context.
+Navigate to the project directory:
+bash
+cd REPOSITORY-NAME
 
-### Install as a PWA
-
-1. Deploy the `www/` folder to any HTTPS static host.
-2. Open the link in Chrome on the phone.
-3. Choose **Add to Home screen** or **Install app**.
-
-After the first load the app works offline.
-
-### Build the Android app
-
-Requirements: Node.js 20 or newer and Android Studio.
-
-```bash
+Install the dependencies:
+bash
 npm install
-npx cap add android
-npx cap sync android
-npx cap open android      # then Run, or Build > Build APK in Android Studio
-```
 
-For voice input, add this line inside `<manifest>` in `android/app/src/main/AndroidManifest.xml`:
+Start the development server:
+bash
+npm run dev
 
-```xml
-<uses-permission android:name="android.permission.RECORD_AUDIO" />
-```
+Open the local URL displayed in your terminal (usually http://localhost:5173) in your browser.
 
-To generate launcher icons from `icon-source-1024.png`:
+Method 2: Access the Live Application
 
-```bash
-npx @capacitor/assets generate --android
-```
+You can directly access the deployed application without installing anything or setting up the project locally.
 
-### iOS (optional)
+🌐 Live Demo: https://wayoutt.netlify.app
 
-```bash
-npm i @capacitor/ios
-npx cap add ios
-npx cap open ios          # requires a Mac with Xcode
-```
-
-### Before you publish
-
-- Set your own `appId` and `appName` in `capacitor.config.json`.
-- Update `name`, `short_name` and colours in `www/manifest.webmanifest`.
-- Bump the cache name in `www/sw.js` (`wayfinder-vN`) whenever you ship changes so installed apps update.
+Simply open the link in your browser and start exploring the application!
 
 ## Using your own building
 
 Floor plans, shops, exits and vertical connectors are defined as data inside `www/index.html` (floor definitions, shop lists and the `ESS`, `STS` and `LFS` connector arrays). Replace them with your own layout, and the routing, search, voice and emergency features adapt automatically.
-
-## Browser support
-
-| Capability | Chrome / Edge | Safari | Firefox | Android app |
-|---|---|---|---|---|
-| 3D map and routing | Yes | Yes | Yes | Yes |
-| Offline (PWA) | Yes | Yes | Limited | Yes |
-| Voice input | Yes | Yes | No (type instead) | Yes (native) |
 
 ## Privacy
 
@@ -277,48 +228,30 @@ flowchart LR
 
 ### Alerts and building administration
 
-- [ ] **Admin-triggered alerts** that notify every occupant to leave early, with push notifications through Firebase Cloud Messaging and an in-app full-screen alert.
-- [ ] **Building-admin panel** to update floor plans, mark hazards, close corridors and block exits in real time.
-- [ ] **Broadcast of live status** so every phone updates its routes the moment an exit or connector is closed.
-- [ ] **Alarm and audio guidance** with spoken, step-by-step directions and haptic cues.
+- **Admin-triggered alerts** that notify every occupant to leave early, with push notifications through Firebase Cloud Messaging and an in-app full-screen alert.
+- **Building-admin panel** to update floor plans, mark hazards, close corridors and block exits in real time.
+- **Broadcast of live status** so every phone updates its routes the moment an exit or connector is closed.
+- **Alarm and audio guidance** with spoken, step-by-step directions and haptic cues.
 
 ### Sensors and crowd intelligence
 
-- [ ] **Fire and smoke detector integration** that automatically marks affected zones as unsafe and re-routes occupants away from them.
-- [ ] **Crowd-aware routing**, where congestion adds a cost to a corridor or exit so people are steered towards less crowded options.
-- [ ] **Live crowd heat-map** for building staff, based on anonymised and aggregated positions.
-- [ ] **Integration with building management systems** and public-address systems.
+- **Fire and smoke detector integration** that automatically marks affected zones as unsafe and re-routes occupants away from them.
+- **Crowd-aware routing**, where congestion adds a cost to a corridor or exit so people are steered towards less crowded options.
+- **Live crowd heat-map** for building staff, based on anonymised and aggregated positions.
+- **Integration with building management systems** and public-address systems.
 
 ### Platform and experience
 
-- [ ] **Multiple buildings** with a building picker, plus a kiosk-style display mode for lobbies and entrances.
-- [ ] **Multilingual voice and text** (Hindi, Hinglish and other regional languages).
-- [ ] **Accessibility upgrades**: full screen-reader audio guidance, high-contrast theme and larger touch targets.
-- [ ] **Offline map packs** that can be downloaded in advance for each venue.
-- [ ] **Augmented-reality guidance** that overlays the route on the camera view.
-- [ ] **Splash screen and unified brand theme** across the website and the app.
-
-### Suggested phases
-
-| Phase | Focus |
-|---|---|
-| **Phase 1** | Live GPS, geofencing, entrance handoff, live "you are here" and auto re-route |
-| **Phase 2** | Admin panel, push alerts and real-time blocked-exit updates |
-| **Phase 3** | Indoor positioning (BLE or Wi-Fi RTT), sensor integration and crowd-aware routing |
-| **Phase 4** | Multi-building support, multilingual voice, AR guidance and analytics |
+- **Multiple buildings** with a building picker, plus a kiosk-style display mode for lobbies and entrances.
+- **Multilingual voice and text** (Hindi, Hinglish and other regional languages).
+- **Accessibility upgrades**: full screen-reader audio guidance, high-contrast theme and larger touch targets.
+- **Offline map packs** that can be downloaded in advance for each venue.
+- **Augmented-reality guidance** that overlays the route on the camera view.
+- **Splash screen and unified brand theme** across the website and the app.
 
 ## Important notice
 
 WayOut is a prototype and a **supplement to, not a replacement for**, certified fire-alarm systems, official evacuation plans, signage and the instructions of emergency personnel. DLF Mall of India is used purely as a demonstration venue. This project is independent and not affiliated with or endorsed by DLF or any of the brands shown. Shop names appear for illustration only.
-
-## Acknowledgements
-
-- [Three.js](https://threejs.org/) for 3D rendering
-- [Capacitor](https://capacitorjs.com/) for the native mobile shell
-- [Fontsource](https://fontsource.org/) distributions of Bricolage Grotesque and Instrument Sans (SIL Open Font License)
-- Outline icon style inspired by [Lucide](https://lucide.dev/)
-
----
 
 <div align="center">
 
