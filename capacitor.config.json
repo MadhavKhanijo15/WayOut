@@ -1,0 +1,7 @@
+{
+  "appId": "com.mallwayfinder.app",
+  "appName": "Mall Wayfinder",
+  "webDir": "www",
+  "backgroundColor": "#10303a",
+  "android": { "allowMixedContent": false }
+}
