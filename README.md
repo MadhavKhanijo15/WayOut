@@ -125,7 +125,7 @@ wayout/
 │   ├── lib/three.min.js        # Three.js r128, bundled locally
 │   ├── fonts/                  # Self-hosted WOFF2 fonts
 │   └── icons/                  # App icons and logo
-├── snippets/                       # README banner and screenshots
+├── snippets/                   # README banner and screenshots
 ├── capacitor.config.json       # Capacitor configuration
 ├── package.json                # Capacitor dependencies and scripts
 ├── icon-source-1024.png        # Source image for Android icon generation
