@@ -252,7 +252,7 @@ flowchart LR
 
 ## Important notice
 
-WayOut is a prototype and a **supplement to, not a replacement for**, certified fire-alarm systems, official evacuation plans, signage and the instructions of emergency personnel. DLF Mall of India is used purely as a demonstration venue. This project is independent and not affiliated with or endorsed by DLF or any of the brands shown. Shop names appear for illustration only.
+WayOut is the prototype and a **supplement to, not a replacement for**, certified fire-alarm systems, official evacuation plans, signage and the instructions of emergency personnel. DLF Mall of India is used purely as a demonstration venue. This project is independent and not affiliated with or endorsed by DLF or any of the brands shown. Shop names appear for illustration only.
 
 <div align="center">
 
