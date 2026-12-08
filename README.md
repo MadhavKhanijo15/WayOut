@@ -241,7 +241,7 @@ flowchart LR
 - **Live crowd heat-map** for building staff, based on anonymised and aggregated positions.
 - **Integration with building management systems** and public-address systems.
 
-### Platform and experience
+### Platform and the experience
 
 - **Multiple buildings** with a building picker, plus a kiosk-style display mode for lobbies and entrances.
 - **Multilingual voice and text** (Hindi, Hinglish and other regional languages).
